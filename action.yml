@@ -287,7 +287,7 @@ runs:
 
     - name: Upload the JSON report
       if: ${{ inputs['json-report'] != '' }}
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       with:
         # The random suffix keeps repeated uses of this Action inside one job
         # from colliding: upload-artifact@v4 refuses a duplicate name.
